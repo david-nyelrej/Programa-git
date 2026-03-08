@@ -1,2 +1,0 @@
-# Programa-git
-Pruebas
